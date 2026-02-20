@@ -1,0 +1,17 @@
+cpu
+mem
+cpu_15m_mean
+cpu_30m_mean
+cpu_60m_std
+mem_15m_mean
+mem_30m_mean
+mem_60m_std
+cpu_slope
+mem_slope
+oom_60m_sum
+restart_60m_sum
+deploy_30m_sum
+hour_sin
+hour_cos
+dow_sin
+dow_cos
